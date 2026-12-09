@@ -1,0 +1,369 @@
+14
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+2. HYPERTENSION
+2
+Key messages
+•	 Hypertension is highly prevalent in Kenya, affecting a quarter of the adult population. 
+•	 Awareness levels are low, and treatment plus control rates are poor in those on follow-
+up even after diagnosis.
+•	 Evaluation of affected patients should assess both global risk for cardiovascular events 
+as well as the presence of hypertension-mediated organ damage (HMOD).
+•	 Calcium channel blocker-based combination therapy is the preferred initial treatment 
+with the use of single pill combinations advocated to enhance adherence.
+15
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+2.1 Introduction
+Hypertension is defined as persistently elevated, systolic and/or diastolic blood pressure (BP) of 140/90 mmHg or more 
+in adults. This is defined by the level of BP at which pharmacologic treatment has been demonstrated to provide benefit. The goal of 
+treatment is to achieve blood pressure below 140/90 mmHg at minimum for most patients, but preferably below 130/80 
+mmHg. Modification of lifestyle factors can delay onset of hypertension, contribute to lowering of blood pressure 
+in treated patients, and in some cases, abolish need for antihypertensive therapy, as well as controlling concurrent 
+cardiovascular risk factors.1
+2.2 Epidemiology
+According to the World Health Organization, approximately 1.3 billion people worldwide between the ages of 30 and 79 
+have hypertension with 78% of these cases reported in low- and middle-income countries.1 Among adults aged 30–79 
+years with hypertension, an estimated 54% have been diagnosed with hypertension, 42% are being treated for their 
+hypertension, and 21% have had their hypertension control.1 
+The number of people with hypertension in Africa has steadily increased over the years. From 54.6 million in 1990, it rose 
+by 70% to 92.3 million in 2000, and then by 41% to 130.2 million in 2010. Experts predict that this number will continue 
+to rise and reach 216.8 million by 2030. It is common for sub-Saharan African countries, particularly in rural areas, to have 
+limited knowledge, management, and control of hypertension. Tanzania and Kenya are among the countries in the region 
+with the highest rates of hypertension.2 The 2015 Kenya STEPS survey reported the estimated prevalence of hypertension 
+at 25%, with a large majority (92%) not on treatment.3 
+2.3 Classification and Grading of Hypertension
+Classification
+Classification is based on etiology as either primary or secondary. The table below describes the characteristics of the two 
+classes of hypertension.
+Hypertension is graded based on the blood pressure measurement. 
+Table 2.1: Definition and Grading of Hypertension4,5 
+Category Systolic (mmHg) Diastolic (mmHg)
+Optimal <120 and <80
+Normal <120 - 129 and/or <80 - 84
+High normal 130–139 and/or 85 - 89
+Grade 1 hypertension 140 -159 and/or 90–99
+Grade 2 hypertension 160 - 179 and/or 100 - 109
+Grade 3 hypertension ≥180 and/or ≥110
+Isolated systolic hypertension* ≥140 and <90
+*Isolated systolic hypertension is graded 1,2, or 3 according to SBP values in the ranges indicated.
+The same classification is used for all ages from 16years.
+Table 2.2:  The Differences Between Primary and Secondary Hypertension
+Primary Secondary
+Over 95% of cases Less than 5%
+No known causes Hypertension with a specific cause
+Develops gradually over time Sudden onset: Often severe and refractory
+Multiple associated risk factors May occur in younger persons
+16
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+2.4 Causes and Risk factors of Hypertension
+The aetiology of hypertension is unknown in up to 95% of cases. This is referred to as essential/primary hypertension. In 
+5% of cases the cause can be identified and sometimes treated, and this is referred to as secondary hypertension.
+Risk factors that are known to be associated with primary hypertension and causes of secondary hypertension are listed 
+in the table below. 
+Table 2.3: Types and Risk Factors for Hypertension
+Risk factors for primary 
+hypertension
+Causes of secondary hypertension
+Endocrine, renal and vascular causes Drugs and other causes
+• Age
+• Race (more in blacks)
+• Family history
+• Overweight/central obesity
+• Metabolic syndrome
+• Physical inactivity
+• Tobacco use
+• High dietary salt
+• Low dietary potassium
+• Stress
+• Chronic/heavy alcohol use
+• Low calcium intake
+• Environmental pollution
+Endocrine
+• Primary hyperaldosteronism (Conn’s 
+syndrome)
+• Cushing’s disease
+• Pheochromocytoma
+• Acromegaly
+• Polycystic ovarian syndrome
+• Hyperthyroidism
+Renal
+• Renal parenchymal disease: chronic 
+glomerulonephritis, polycystic 
+disease, or any cause of CKD
+• Renal vascular disease – renal artery 
+stenosis.
+Vascular
+• Coarctation of the aorta
+Drugs
+• Anabolic steroids
+• Combined oral contraceptive 
+pills
+• NSAIDS
+• Sympathomimetic drugs
+• Psychoactive/recreational 
+drugs: 
+• Amphetamines
+• Cocaine
+Others
+• Sleep apnoea
+• Pregnancy
+• Intracranial tumours
+2.5 Clinical Presentation and Diagnosis 
+2.5.1 History
+Patients with hypertension are often asymptomatic; however specific symptoms can suggest secondary hypertension or 
+hypertensive complications. A complete medical and family history should include the following:
+Table 2.4: Components of Past Medical and Family History
+Component Description
+Blood Pressure • Onset and duration of hypertension
+• Current and previous antihypertensive medication
+• Other medications including over-the counter medicines that can influence BP levels
+• History of intolerance (side-effects) of antihypertensive medications
+• Adherence to antihypertensive treatment
+• Previous hypertension with oral contraceptive use or during pregnancy
+• Family history of hypertension
+17
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+Assessment of CV 
+risk factors
+• Personal history of:
+• Cardiovascular disease: myocardial infarction, heart failure (HF), stroke, transient 
+ischemic attacks (TIA), peripheral arterial disease
+• Diabetes
+• Dyslipidaemia
+• Chronic kidney disease (CKD)
+• Diet
+• Smoking status
+• Alcohol intake
+• Physical activity (See Chapter 1: Prevention of Atherosclerotic Cardiovascular Disease for 
+more information) 
+• Psychosocial aspects (e.g., history of depression)*
+• Family history of:
+• Premature cardiovascular disease
+• Familial hypercholesterolemia
+• Diabetes
+Symptoms and signs 
+of hypertension and 
+coexistent illnesses
+• Chest pain
+• Shortness of breath
+• Palpitations
+• Intermittent Claudication 
+• Peripheral oedema
+• Headaches
+• Blurred vision
+• Urinary symptoms e.g. nocturia, oliguria, haematuria
+• Dizziness
+Symptoms 
+suggestive 
+of secondary 
+hypertension
+• Muscle weakness/tetany/cramps, arrhythmias (hypokalaemia/ primary aldosteronism)
+• Flash pulmonary oedema (renal artery stenosis)
+• Sweating, palpitations, frequent headaches (pheochromocytoma)
+• Snoring, daytime sleepiness (obstructive sleep apnoea)
+• Symptoms suggestive of thyroid disease
+• Symptoms suggestive of renal disease as above.
+*As diagnosed by a qualified mental health professional using established criteria. 
+Adapted from the ISH Guidelines, 2020
+2.5.2 Physical Examination
+A thorough physical examination can confirm the diagnosis of hypertension, identify hypertension mediated organ 
+dysfunction (HMOD), and/or secondary hypertension. It should include:
+• Cardiovascular examination: 
+• Examination of the pulses including rate, rhythm, volume character and examination of the peripheral pulses 
+including radio-femoral and radio-radial delay.
+• Jugular venous pulse/pressure 
+• Apex beat, extra heart sounds 
+• Basal crackles 
+• Peripheral oedema
+• Bruits (carotid, abdominal, femoral)
+• Other organs/systems: 
+• Enlarged kidneys 
+• Neck circumference >40 cm (obstructive sleep apnoea)
+18
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+• Enlarged thyroid 
+• Increased body mass index (BMI)/waist circumference
+• Fatty deposits and coloured striae (Cushing’s disease/syndrome)
+• Other signs of heart failure: tender hepatomegaly, ascites
+2.5.3 Blood Pressure Measurement
+The accurate diagnosis of hypertension depends on the accurate measurement of BP.  Figure 2.1 gives details of the 
+procedure of BP measurement at the clinic.
+1. For manual auscultatory 
+devices the inflatable 
+bladder of the cuff 
+must cover 75-100% 
+of the individual’s arm 
+circumference.
+2. For electronic devices use 
+cuffs according to devices 
+lists at www.stridebp.org
+Feet flat on 
+floor
+Back 
+supported
+No talking during and between measurements
+Cuff to fit arm size (small, usual, large)1
+Arm bare and resting. Mid-arm at heart level
+Validated electronic upper-arm cuff 
+2 or manual auscultatory
+ • Quiet room, comfortable temperature.
+ • No smoking coffee, exercise for 30 min
+ • Empty bladder
+ • Relax for 3-5 min
+ • Take 3 measurements at 1 min intervals
+ • Use the average of the last 2 measurements.
+Figure 2.1: BP Measurement 
+Source: Unger T, Borghi C, Charchar F, Khan NA, Poulter NR, Prabhakaran D, et al. 2020 International Society of Hypertension 
+Global Hypertension Practice Guidelines. Hypertension (Dallas, Tex : 1979). 2020;75(6):1334-57. Copyright © American Heart 
+Association, Inc.
+2.5.4 Out of Office Blood Pressure Monitoring
+Measuring blood pressure outside of a health facility has proven to be important for diagnosing and treating hypertension. 
+There are two main methods: home blood pressure monitoring, where patients use automated devices to measure their 
+own blood pressure, and ambulatory blood pressure monitoring, where patients wear a device that measures their blood 
+pressure every 15 minutes to 1 hour. These methods can help identify various BP phenotypes as described below:  
+19
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+A Normal blood pressure (BP normal both at health facility and outside health facility)
+B Masked hypertension (individuals who BP is normal at the health facility and elevated outside)
+C White-coat hypertension (individual whose BP is elevated in the health facility and normal outside)
+D Sustained hypertension (those who are truly hypertensive-BP is elevated both at the health facility and outside)
+Detection of white coat and masked hypertension in patients not on drug therapy is described in the figure below:
+Table 2.5: Detection of White Coat or Masked Hypertension in Patients Not on Drug Therapy
+Method SBP (mmHg) DBP (mmHg)
+Office BP ≥140 and/or ≥90
+Ambulatory BP
+Awake mean ≥135 and/or ≥85
+Asleep mean ≥120 and/or ≥70
+24-hr mean ≥130 and/or ≥80
+Home BP mean ≥135 and/or ≥85
+2.5.5 Actions After Health Facility BP Measurement
+After initial BP measurement, the next course of action is dictated by the BP readings, as shown in the table below.
+Table 2.6: Actions After Initial BP Measurement
+<140/90 mmHg 140–159/90–99 mmHg (Grade 1) ≥160/100 mmHg (Grade 2)
+Re-measure within 1 
+year 
+Confirm with out-of-office BP measurements 
+(to r/o white coat or masked hypertension); 
+alternatively confirm with repeated 2-3 clinic 
+visits at 1 to 4-week intervals, depending on the 
+BP level. 
+Confirm diagnosis within a few days; 
+otherwise start treatment immediately in 
+patients at high risk.
+2.5.6 Basic Investigations
+The basic package of investigations after hypertension diagnosis or during follow-up includes:
+Blood tests: Total blood count, Urea Electrolyte Creatinine, lipid profile, blood glucose
+• Urine test: Dipstick urine test.
+• 12-lead ECG: Detection of atrial fibrillation, left ventricular hypertrophy (LVH), ischemic heart disease
+• Pregnancy test in women of childbearing potential
+Additional tests may be ordered depending on the specific needs of the patient and the healthcare setting. These include 
+microalbuminuria, HbA1C levels, echocardiogram, ankle-brachial index, carotid Doppler ultrasound, and serum uric acid.
+2.5.7 Assessment for Complications
+The table below shows the main complications of hypertension, and the suggested evaluation approaches. 
+20
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+Table 2.7: Hypertension Complications and Diagnostic Approaches
+Complication Assessment
+TIA or strokes CT or MRI brain should be considered in patients with neurologic disturbances, cognitive decline 
+and memory loss
+Heart (CAD, LVH) A 12-lead ECG, two-dimensional transthoracic echocardiogram (ECHO)
+Kidney damage UEC and eGFR, albuminuria (dipstick or urinary albumin creatinine ratio), ultrasound/renal artery 
+Doppler, CT/MR angiography
+Peripheral artery 
+disease
+Carotid ultrasound, carotid-femoral pulse wave velocity, ankle-brachial index
+Hypertensive 
+retinopathy
+Fundoscopy, preferably done by a trained professional after pupil dilation
+CT, computed tomography; MRI, magnetic resonance imaging; ECG, electrocardiogram; UEC, urea, electrolytes, creatinine; 
+eGFR, estimated glomerular filtration rate.
+(Adapted from the ISH guidelines, 2020)
+Risk stratification according to additional risk factors, presence of hypertension-mediated organ damage and previous 
+disease should then be done. A simplified classification of hypertension risk in a 60-year male patient is shown in the table 
+below:4
+Table 2.8: Simplified Classification of Hypertension Risk in a 60-Year Male Patient
+Other risk factors, HMOD, or 
+disease
+High-normal
+SBP 130-139
+DBP 85-89
+Grade 1
+SBP 140-159
+DBP 90-99
+Grade 2
+SBP ≥160
+DBP ≥100
+No other risk factors Low Low Moderate High
+1 or 2 risk factors Low Moderate High
+≥3 risk factors Low Moderate High High
+HMOD, CKD Grade 3, diabetes 
+mellitus, CVD
+High High High
+HMOD, hypertension-mediated organ damage; SBP, systolic blood pressure; DBP, diastolic blood pressure; CKD, chronic kidney 
+disease; CVD, cardiovascular disease.
+2.6 Management of Hypertension
+The overall aim of the treatment of hypertension is the adequate control of blood pressure and the control of other risk 
+factors to reduce morbidity and mortality.
+2.6.1 Non-pharmacologic Therapy/Lifestyle Modification
+At every clinic visit, all patients should receive advice about lifestyle modification. Healthy lifestyle choices can reduce 
+blood pressure and cardiovascular risk and reduce the dose and number of antihypertensive medications required. 
+The appropriate lifestyle advice includes avoidance of alcohol and tobacco use, daily adequate physical activity, 
+consumption of a healthy diet (like DASH diet), stress reduction, and reduced exposure to air pollution. Refer to Chapter 1 
+for more details on lifestyle interventions (physical activity, healthy diet, tobacco cessation, and avoidance of alcohol). The 
+components of the DASH diet are described in Chapter 1.
+21
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+Figure 2.2: Threshold for Treatment Initiation 
+(Adapted from the ISH guidelines, 2020)
+ Established diagnosis of hypertension
+Grade 1 (BP 140 -159/90 - 99) Grade 2 (BP)
+High risk? (CVD, CKD, DM or hypertension-
+mediated organ damage)
+No Yes
+Immediate drug treatment in all patients
+Drug treatment after 
+3-6 months of lifestyle 
+modifications, if BP still 
+not controlled
+Start drug treatment 
+immediately.
+Lifestyle advice
+2.6.2 Pharmacologic Therapy
+The decision to initiate pharmacologic treatment on the level of BP and the overall CV risk as shown in figure 2.2 below.
+22
+KENYA NATIONAL GUIDELINES FOR THE MANAGEMENT OF CARDIOVASCULAR DISEASES
+Step 2
+Dual high dose combination: CCB+ TD, or CCB+ACEI/ARB, or ACEI/ARB+TD
+CCB, calcium channel blocker; ACEI, angiotensin-converting enzyme inhibitor; ARB, angiotensin receptor 
+blocker; HTN, hypertension; ACS, acute coronary syndrome; TD – thiazide or thiazide like diuretic.
+Long acting agents that can be given once a day are preferred. They should preferably be given as single pill combinations.
+The recommended dosages and common side effects of various antihypertensive medications is outlined below.
+Table 2.9: Antihypertensive Agents and Their Common Side Effects
+Drug class Examples Recommended 
+Initiating doses
+Maximum daily dose Possible side effects
+ CCB Amlodipine 5 mg OD 10 mg OD Oedema
+Fatigue
+Headache
+Palpitations
+Felodipine 5 mg OD 10 mg OD
+Nifedipine LA tabs: 30 mg OD 
+(Preferred)
+Retard tabs: 10 mg 
+BD
+LA tabs: 90 mg OD
+Retard tabs: 30 mg BD
+Step 1
+Dual low dose combination: CCB+TD or CCB+ACEI/ARB, or ACEI/ARB+TD
+Monotherapy may be considered in low risk patients e.g. grade 1 HTN (SBP ≤150 mmHg) or in old 
+(≥80 yrs) or frail patients
+Step 3
+Triple combination: CCB+ TD + ACEi/ARB
+Step 4
+Triple therapy+ preferably an MRA e.g. spironolactone. Beta blockers; centrally-acting agents e.g. 
+Methyldopa and Clonidine; direct acing vasodilators e.g. Hydralazine and Minoxidil;  alpha bockers  e.g. 
+Prazosin and Doxazocin) 
+Beta blockers at any treatment step when there is a compelling indication for their use  e.g. heart 
+failure, angina, ACS, atrial fibrillation.
+Figure2.3: Stepwise Titration of Anti-Hypertensive Medication
+Stepwise titration of anti-hypertensive medication
+Pharmacologic treatment should be titrated stepwise, to attain desired treatment targets, as shown in the chart below:
